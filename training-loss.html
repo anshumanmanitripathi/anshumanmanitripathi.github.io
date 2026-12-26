@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Training Loss Falls and Deployment Error Rises: A Reproducible Simulation of a Changing Class Balance</title>
+<meta name="citation_title" content="When Training Loss Falls and Deployment Error Rises: A Reproducible Simulation of a Changing Class Balance">
+<meta name="citation_author" content="Anshuman Mani Tripathi">
+<meta name="citation_author" content="Priyanka Mishra">
+<meta name="citation_author" content="Upendra Nath Tripathi">
+<meta name="citation_publication_date" content="2026/12/27">
+<meta name="citation_doi" content="10.5281/zenodo.25669567">
+<meta name="citation_pdf_url" content="https://anshumanmanitripathi.github.io/training-loss.pdf">
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:960px;padding:0 6% 5rem;background:#faf9f5;color:#172d38;font:17px/1.6 system-ui,sans-serif}header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;padding:24px 0;border-bottom:1px solid #afbbb6;font-size:14px}header strong,small{font:bold 12px/1.6 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#16675c}a{color:#09665c;text-underline-offset:4px;overflow-wrap:anywhere}main{padding:58px 0 24px}h1,h2,h3{font:normal clamp(38px,6vw,68px)/1.06 Georgia,serif;letter-spacing:-.035em;margin:16px 0 24px}h2{font-size:32px}h3{font-size:25px;line-height:1.25}p{max-width:67ch}section{border-top:1px solid #afbbb6;margin-top:42px;padding-top:12px}article{border-left:3px solid #177568;padding-left:22px}footer{border-top:1px solid #afbbb6;border-bottom:none;margin-top:32px}nav a{margin-right:15px}.lead{font:22px/1.5 Georgia;color:#355761}.plot{width:100%;height:60px;margin-top:18px}
+</style></head><body><header><a href="./">← Anshuman Mani Tripathi</a><strong>Technical note · Zenodo</strong></header>
+<main><small>27 December 2026 · Version 1</small>
+<h1 style="font-size:clamp(32px,5vw,48px)">When Training Loss Falls and Deployment Error Rises: A Reproducible Simulation of a Changing Class Balance</h1>
+<p class="lead">Anshuman Mani Tripathi, Priyanka Mishra, Upendra Nath Tripathi</p>
+<nav><a href="training-loss.pdf">Full text (PDF)</a><a href="https://doi.org/10.5281/zenodo.25669567">DOI 10.5281/zenodo.25669567</a></nav>
+<section><h2>Abstract</h2><p>A predictor that learns a single event probability improved on its training data in 1,000 simulated runs on average. When the event rate changed from one in four to three in four, its mean squared prediction error rose from 0.25000 to 0.44090. The model learned the historical rate accurately. The new population made that estimate misleading.</p></section>
+<section><h2>Reproducibility</h2><p>Each run uses 64 simulated binary observations and 12 gradient steps. The <a href="https://zenodo.org/records/25669567">Zenodo record</a> includes the Node.js program and 13,000 rows of results.</p><p>This educational note has not been peer reviewed. AI use included simulation design, code generation and execution, and drafting the interpretation.</p></section></main>
+<footer><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><a href="./">Research profile</a></footer></body></html>
